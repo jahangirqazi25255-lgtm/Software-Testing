@@ -1,0 +1,12 @@
+{
+  "username": "standard_user",
+  "password": "secret_sauce",
+  "invalidusername": "wrong_user",
+  "invalidpassword": "wrong_password",
+  "url": "https://www.saucedemo.com",
+  "producttext": "Products",
+  "orderconfirmationtext": "Thank you for your order!",
+  "firstname": "Morris",
+  "lastname": "Dan",
+  "zipcode": "AX-8965"
+}
