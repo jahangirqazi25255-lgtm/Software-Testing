@@ -1,0 +1,36 @@
+Test Started
+Chrome Opened
+Website Opened
+Login Process Started
+Entering Username...
+Username Entered Successfully!
+Entering Password...
+Password Entered Successfully!
+Checking Login Button...
+Login Button Found!
+Login Button Clicked Successfully!
+Login Process Completed
+Location Selected: Sydney
+Hotel Selected: Hotel Creek
+Room Type Selected: Standard
+Rooms Selected: 2 - Two
+Check In Date: 01/11/2026
+Check Out Date: 02/11/2026
+Adults Selected: 1 - One
+Children Selected: 0 - None
+Search Button Clicked!
+Hotel Search Completed!
+Selecting Hotel...
+Hotel Selected Successfully!
+Clicking Continue Button...
+Continue Button Clicked!
+TC-111: Booking Details Verification
+-------------------------------------
+Hotel Name: Hotel Creek
+Location: Sydney
+Room Type: Standard
+Total Days: 1 Day(s)
+Price Per Night: AUD 125
+TC-111: All Booking Details Verified!
+Test Completed
+Browser kept open for debugging.

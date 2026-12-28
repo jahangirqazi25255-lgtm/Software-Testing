@@ -1,0 +1,99 @@
+Test Started
+Chrome Opened
+Website Opened
+Login Process Started
+Entering Username...
+Username Entered Successfully!
+Entering Password...
+Password Entered Successfully!
+Checking Login Button...
+Login Button Found!
+Login Button Clicked Successfully!
+Login Process Completed
+TC-102: Login Completed!
+TC-102: Search Hotel Page Opened!
+TC-102 Check-in: 08/11/2026
+TC-102 Check-out: 06/11/2026
+Location Selected: Sydney
+Hotel Selected: Hotel Creek
+Room Type Selected: Standard
+Rooms Selected: 1 - One
+Check In Date: 08/11/2026
+Check Out Date: 06/11/2026
+Adults Selected: 2 - Two
+Children Selected: 0 - None
+Search Button Clicked!
+Hotel Search Completed!
+TC-102: Search Button Clicked!
+TC-102 Page Response:
+Welcome to Adactin Group of Hotels Search Hotel | Booked Itinerary | Change Password | Logout
+Adactin Hotel Mobile App
+DOWNLOAD the Hotel Mobile App and extend your experience. Click to know more about how to get the app on Android or IOS.
+HotelApp Web Services
+Access Hotel App SOAP and Rest Services to learn web services testing. Click to know more.
+Sample TestCases
+DOWNLOAD a complete set of readymade sample TEST CASES for this application. Enjoy automation!
+Known Defects
+DOWNLOAD list of known defects for this application.
+Book on Automation
+About Adactin
+Get solutions for all your testing needs. Visit www.adactin.com today!
+Search Hotel (Fields marked with Red asterix (*) are mandatory)
+Location*  
+            
+- Select Location -
+            Sydney
+            Melbourne
+            Brisbane
+            Adelaide
+   London
+            New York
+            Los Angeles
+            Paris
+             Hotels  
+            
+- Select Hotel -
+            Hotel Creek
+            Hotel Sunshine
+            Hotel Hervey
+            Hotel Cornice
+             Room Type  
+            
+- Select Room Type -
+            Standard
+            Double
+            Deluxe
+            Super Deluxe
+             Number of Rooms*  
+            
+- Select Number of Rooms -
+            1 - One
+            2 - Two
+            3 - Three
+            4 - Four
+   5 - Five
+            6 - Six
+            7 - Seven
+   8 - Eight
+            9 - Nine
+            10 - Ten
+             Check In Date*  (dd/mm/yyyy) Check-In Date shall be before than Check-Out Date
+Check Out Date*  (dd/mm/yyyy) Check-Out Date shall be after than Check-In Date
+Adults per Room*  
+            
+- Select Adults per Room -
+            1 - One
+            2 - Two
+            3 - Three
+            4 - Four
+             Children per Room  
+            
+0 - None
+            1 - One
+            2 - Two
+            3 - Three
+            4 - Four
+               © 2026 - Adactin.com. All Rights Reserved. Adactin Group Pty. Ltd.
+TC-102 Passed: Both Date Validation Messages Displayed!
+Test Completed
+Browser kept open for debugging.

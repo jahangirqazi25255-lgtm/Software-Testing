@@ -1,0 +1,28 @@
+Test Started
+Chrome Opened
+Website Opened
+Login Process Started
+Entering Username...
+Username Entered Successfully!
+Entering Password...
+Password Entered Successfully!
+Checking Login Button...
+Login Button Found!
+Login Button Clicked Successfully!
+Login Process Completed
+Login Completed!
+Search Hotel Page Opened!
+Location Selected: Sydney
+Hotel Selected: Hotel Creek
+Room Type Selected: Standard
+Rooms Selected: 1 - One
+Check In Date: 01/11/2026
+Check Out Date: 03/11/2026
+Adults Selected: 2 - Two
+Children Selected: 0 - None
+Search Button Clicked!
+Hotel Search Completed!
+Hotel Search Completed!
+Hotel Search Test Passed!
+Test Completed
+Browser kept open for debugging.

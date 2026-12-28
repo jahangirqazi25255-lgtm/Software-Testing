@@ -1,0 +1,45 @@
+Test Started
+Chrome Opened
+Website Opened
+Login Process Started
+Entering Username...
+Username Entered Successfully!
+Entering Password...
+Password Entered Successfully!
+Checking Login Button...
+Login Button Found!
+Login Button Clicked Successfully!
+Login Process Completed
+Login Successful!
+Location Selected: Sydney
+Selected Search Location: Sydney
+Hotel Selected: Hotel Creek
+Room Type Selected: Standard
+Rooms Selected: 1 - One
+Check In Date: 01/11/2026
+Check Out Date: 03/11/2026
+Adults Selected: 2 - Two
+Children Selected: 0 - None
+Search Button Clicked!
+Hotel Search Successful!
+Reading Location from Select Hotel Page...
+Location on Select Hotel Page: Sydney
+TC-104 Passed: Location Matched Successfully!
+Check-in Date on Select Hotel Page: 01/11/2026
+TC-105 Passed: Check-in Date Matched!
+Check-out Date on Select Hotel Page: 03/11/2026
+TC-105 Passed: Check-out Date Matched!
+Room Count on Select Hotel Page: 1 Rooms
+TC-106 Passed: Room Count Matched Successfully!
+Room Type on Select Hotel Page: Standard
+TC-107 Passed: Room Type Matched Successfully!
+Price Per Night: 125
+Total Price on Select Hotel Page: 260
+========== TC-108 PRICE DETAILS ==========
+Price Per Night: 125
+Room Count: 1
+Number of Nights: 2
+Expected Total Price: 250
+Actual Website Total Price: 260
+Test Completed
+Browser kept open for debugging.

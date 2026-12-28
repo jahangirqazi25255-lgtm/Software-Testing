@@ -1,0 +1,623 @@
+Test Started
+Chrome Opened
+Website Opened
+Login Process Started
+Entering Username...
+Username Entered Successfully!
+Entering Password...
+Password Entered Successfully!
+Checking Login Button...
+Login Button Found!
+Login Button Clicked Successfully!
+Login Process Completed
+Location Selected: Adelaide
+Hotel Selected: Hotel Cornice
+Room Type Selected: Standard
+Rooms Selected: 2 - Two
+Check In Date: 01/11/2026
+Check Out Date: 02/11/2026
+Adults Selected: 1 - One
+Children Selected: 0 - None
+Search Button Clicked!
+Hotel Search Completed!
+Selecting Hotel...
+Hotel Selected Successfully!
+Clicking Continue Button...
+Continue Button Clicked!
+Booking form fields filled.
+Book Now button clicked.
+Booking confirmation page opened.
+TC-115: Booking Created Successfully!
+TC-115 Order ID: 56GAB178ME
+My Itinerary Button Clicked!
+TC-115: Booked Itinerary Page Opened!
+Expected Order ID: 56GAB178ME
+Total Order ID Fields Found: 27
+--------------------------------
+Order Field ID: order_id_text
+Order ID Value: 
+Row HTML:
+<tr>
+					<td width="40%" class="login_title">Booked Itinerary</td>
+					<td align="center"><label id="search_result_error" class="reg_error">
+					</label>
+					</td>
+					<td width="40%" align="right">Search Order Id 
+			        <input name="order_id_text" type="text" class="input_search" id="order_id_text" value="" size="15" maxlength="10"><input type="submit" name="search_hotel_id" id="search_hotel_id" class="button_search" style="width:50px;" value="Go">&nbsp;&nbsp;</td>
+				  </tr>
+Hotel: NOT FOUND
+Location: NOT FOUND
+--------------------------------
+Order Field ID: order_id_1641950
+Order ID Value: D6U20P370E
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641950"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641950" id="order_id_1641950" type="text" value="D6U20P370E" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641950" id="btn_id_1641950" type="button" style="width:150px;" value="Cancel D6U20P370E" onclick="cancel_booking('1641950','D6U20P370E');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641950" id="hotel_name_1641950" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641950" id="location_1641950" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641950" id="rooms_1641950" type="text" value="1 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641950" id="first_name_1641950" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641950" id="last_name_1641950" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641950" id="arr_date_1641950" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641950" id="dep_date_1641950" type="text" value="03/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641950" id="no_days_1641950" type="text" value="2 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641950" id="room_type_1641950" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641950" id="price_night_1641950" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641950" id="total_price_1641950" type="text" value="AUD $ 286" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641951
+Order ID Value: R480G8C3R1
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641951"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641951" id="order_id_1641951" type="text" value="R480G8C3R1" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641951" id="btn_id_1641951" type="button" style="width:150px;" value="Cancel R480G8C3R1" onclick="cancel_booking('1641951','R480G8C3R1');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641951" id="hotel_name_1641951" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641951" id="location_1641951" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641951" id="rooms_1641951" type="text" value="1 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641951" id="first_name_1641951" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641951" id="last_name_1641951" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641951" id="arr_date_1641951" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641951" id="dep_date_1641951" type="text" value="03/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641951" id="no_days_1641951" type="text" value="2 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641951" id="room_type_1641951" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641951" id="price_night_1641951" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641951" id="total_price_1641951" type="text" value="AUD $ 286" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641952
+Order ID Value: 80D8P9C0HB
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641952"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641952" id="order_id_1641952" type="text" value="80D8P9C0HB" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641952" id="btn_id_1641952" type="button" style="width:150px;" value="Cancel 80D8P9C0HB" onclick="cancel_booking('1641952','80D8P9C0HB');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641952" id="hotel_name_1641952" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641952" id="location_1641952" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641952" id="rooms_1641952" type="text" value="1 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641952" id="first_name_1641952" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641952" id="last_name_1641952" type="text" value="Test" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641952" id="arr_date_1641952" type="text" value="31/10/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641952" id="dep_date_1641952" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641952" id="no_days_1641952" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641952" id="room_type_1641952" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641952" id="price_night_1641952" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641952" id="total_price_1641952" type="text" value="AUD $ 149" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641953
+Order ID Value: GJUL6EM468
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641953"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641953" id="order_id_1641953" type="text" value="GJUL6EM468" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641953" id="btn_id_1641953" type="button" style="width:150px;" value="Cancel GJUL6EM468" onclick="cancel_booking('1641953','GJUL6EM468');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641953" id="hotel_name_1641953" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641953" id="location_1641953" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641953" id="rooms_1641953" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641953" id="first_name_1641953" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641953" id="last_name_1641953" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641953" id="arr_date_1641953" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641953" id="dep_date_1641953" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641953" id="no_days_1641953" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641953" id="room_type_1641953" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641953" id="price_night_1641953" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641953" id="total_price_1641953" type="text" value="AUD $ 149" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641954
+Order ID Value: 4ZU4NR10W5
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641954"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641954" id="order_id_1641954" type="text" value="4ZU4NR10W5" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641954" id="btn_id_1641954" type="button" style="width:150px;" value="Cancel 4ZU4NR10W5" onclick="cancel_booking('1641954','4ZU4NR10W5');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641954" id="hotel_name_1641954" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641954" id="location_1641954" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641954" id="rooms_1641954" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641954" id="first_name_1641954" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641954" id="last_name_1641954" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641954" id="arr_date_1641954" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641954" id="dep_date_1641954" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641954" id="no_days_1641954" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641954" id="room_type_1641954" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641954" id="price_night_1641954" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641954" id="total_price_1641954" type="text" value="AUD $ 149" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641955
+Order ID Value: T9HQ3H8O73
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641955"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641955" id="order_id_1641955" type="text" value="T9HQ3H8O73" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641955" id="btn_id_1641955" type="button" style="width:150px;" value="Cancel T9HQ3H8O73" onclick="cancel_booking('1641955','T9HQ3H8O73');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641955" id="hotel_name_1641955" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641955" id="location_1641955" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641955" id="rooms_1641955" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641955" id="first_name_1641955" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641955" id="last_name_1641955" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641955" id="arr_date_1641955" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641955" id="dep_date_1641955" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641955" id="no_days_1641955" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641955" id="room_type_1641955" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641955" id="price_night_1641955" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641955" id="total_price_1641955" type="text" value="AUD $ 149" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641956
+Order ID Value: 3M5F7EM4RM
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641956"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641956" id="order_id_1641956" type="text" value="3M5F7EM4RM" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641956" id="btn_id_1641956" type="button" style="width:150px;" value="Cancel 3M5F7EM4RM" onclick="cancel_booking('1641956','3M5F7EM4RM');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641956" id="hotel_name_1641956" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641956" id="location_1641956" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641956" id="rooms_1641956" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641956" id="first_name_1641956" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641956" id="last_name_1641956" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641956" id="arr_date_1641956" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641956" id="dep_date_1641956" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641956" id="no_days_1641956" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641956" id="room_type_1641956" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641956" id="price_night_1641956" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641956" id="total_price_1641956" type="text" value="AUD $ 149" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641957
+Order ID Value: 9W5UAM32V0
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641957"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641957" id="order_id_1641957" type="text" value="9W5UAM32V0" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641957" id="btn_id_1641957" type="button" style="width:150px;" value="Cancel 9W5UAM32V0" onclick="cancel_booking('1641957','9W5UAM32V0');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641957" id="hotel_name_1641957" type="text" value="Hotel Cornice" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641957" id="location_1641957" type="text" value="Adelaide" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641957" id="rooms_1641957" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641957" id="first_name_1641957" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641957" id="last_name_1641957" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641957" id="arr_date_1641957" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641957" id="dep_date_1641957" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641957" id="no_days_1641957" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641957" id="room_type_1641957" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641957" id="price_night_1641957" type="text" value="AUD $ 100" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641957" id="total_price_1641957" type="text" value="AUD $ 121" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Cornice
+Location: Adelaide
+--------------------------------
+Order Field ID: order_id_1641958
+Order ID Value: 14DDT734NV
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641958"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641958" id="order_id_1641958" type="text" value="14DDT734NV" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641958" id="btn_id_1641958" type="button" style="width:150px;" value="Cancel 14DDT734NV" onclick="cancel_booking('1641958','14DDT734NV');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641958" id="hotel_name_1641958" type="text" value="Hotel Cornice" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641958" id="location_1641958" type="text" value="Adelaide" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641958" id="rooms_1641958" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641958" id="first_name_1641958" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641958" id="last_name_1641958" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641958" id="arr_date_1641958" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641958" id="dep_date_1641958" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641958" id="no_days_1641958" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641958" id="room_type_1641958" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641958" id="price_night_1641958" type="text" value="AUD $ 100" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641958" id="total_price_1641958" type="text" value="AUD $ 121" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Cornice
+Location: Adelaide
+--------------------------------
+Order Field ID: order_id_1641959
+Order ID Value: EDE407CO39
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641959"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641959" id="order_id_1641959" type="text" value="EDE407CO39" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641959" id="btn_id_1641959" type="button" style="width:150px;" value="Cancel EDE407CO39" onclick="cancel_booking('1641959','EDE407CO39');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641959" id="hotel_name_1641959" type="text" value="Hotel Cornice" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641959" id="location_1641959" type="text" value="Adelaide" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641959" id="rooms_1641959" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641959" id="first_name_1641959" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641959" id="last_name_1641959" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641959" id="arr_date_1641959" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641959" id="dep_date_1641959" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641959" id="no_days_1641959" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641959" id="room_type_1641959" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641959" id="price_night_1641959" type="text" value="AUD $ 100" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641959" id="total_price_1641959" type="text" value="AUD $ 121" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Cornice
+Location: Adelaide
+--------------------------------
+Order Field ID: order_id_1641960
+Order ID Value: 26764M43KI
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641960"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641960" id="order_id_1641960" type="text" value="26764M43KI" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641960" id="btn_id_1641960" type="button" style="width:150px;" value="Cancel 26764M43KI" onclick="cancel_booking('1641960','26764M43KI');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641960" id="hotel_name_1641960" type="text" value="Hotel Cornice" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641960" id="location_1641960" type="text" value="Adelaide" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641960" id="rooms_1641960" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641960" id="first_name_1641960" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641960" id="last_name_1641960" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641960" id="arr_date_1641960" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641960" id="dep_date_1641960" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641960" id="no_days_1641960" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641960" id="room_type_1641960" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641960" id="price_night_1641960" type="text" value="AUD $ 100" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641960" id="total_price_1641960" type="text" value="AUD $ 121" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Cornice
+Location: Adelaide
+--------------------------------
+Order Field ID: order_id_1641961
+Order ID Value: 147AYET6IC
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641961"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641961" id="order_id_1641961" type="text" value="147AYET6IC" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641961" id="btn_id_1641961" type="button" style="width:150px;" value="Cancel 147AYET6IC" onclick="cancel_booking('1641961','147AYET6IC');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641961" id="hotel_name_1641961" type="text" value="Hotel Cornice" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641961" id="location_1641961" type="text" value="Adelaide" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641961" id="rooms_1641961" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641961" id="first_name_1641961" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641961" id="last_name_1641961" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641961" id="arr_date_1641961" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641961" id="dep_date_1641961" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641961" id="no_days_1641961" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641961" id="room_type_1641961" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641961" id="price_night_1641961" type="text" value="AUD $ 100" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641961" id="total_price_1641961" type="text" value="AUD $ 121" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Cornice
+Location: Adelaide
+--------------------------------
+Order Field ID: order_id_1641962
+Order ID Value: 663AU2FSKV
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641962"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641962" id="order_id_1641962" type="text" value="663AU2FSKV" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641962" id="btn_id_1641962" type="button" style="width:150px;" value="Cancel 663AU2FSKV" onclick="cancel_booking('1641962','663AU2FSKV');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641962" id="hotel_name_1641962" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641962" id="location_1641962" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641962" id="rooms_1641962" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641962" id="first_name_1641962" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641962" id="last_name_1641962" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641962" id="arr_date_1641962" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641962" id="dep_date_1641962" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641962" id="no_days_1641962" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641962" id="room_type_1641962" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641962" id="price_night_1641962" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641962" id="total_price_1641962" type="text" value="AUD $ 149" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641963
+Order ID Value: 192IVSKH74
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641963"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641963" id="order_id_1641963" type="text" value="192IVSKH74" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641963" id="btn_id_1641963" type="button" style="width:150px;" value="Cancel 192IVSKH74" onclick="cancel_booking('1641963','192IVSKH74');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641963" id="hotel_name_1641963" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641963" id="location_1641963" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641963" id="rooms_1641963" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641963" id="first_name_1641963" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641963" id="last_name_1641963" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641963" id="arr_date_1641963" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641963" id="dep_date_1641963" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641963" id="no_days_1641963" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641963" id="room_type_1641963" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641963" id="price_night_1641963" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641963" id="total_price_1641963" type="text" value="AUD $ 149" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641965
+Order ID Value: F16QCW710F
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641965"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641965" id="order_id_1641965" type="text" value="F16QCW710F" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641965" id="btn_id_1641965" type="button" style="width:150px;" value="Cancel F16QCW710F" onclick="cancel_booking('1641965','F16QCW710F');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641965" id="hotel_name_1641965" type="text" value="Hotel Cornice" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641965" id="location_1641965" type="text" value="Adelaide" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641965" id="rooms_1641965" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641965" id="first_name_1641965" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641965" id="last_name_1641965" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641965" id="arr_date_1641965" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641965" id="dep_date_1641965" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641965" id="no_days_1641965" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641965" id="room_type_1641965" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641965" id="price_night_1641965" type="text" value="AUD $ 100" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641965" id="total_price_1641965" type="text" value="AUD $ 121" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Cornice
+Location: Adelaide
+--------------------------------
+Order Field ID: order_id_1641967
+Order ID Value: 5E2NFPBJ57
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641967"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641967" id="order_id_1641967" type="text" value="5E2NFPBJ57" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641967" id="btn_id_1641967" type="button" style="width:150px;" value="Cancel 5E2NFPBJ57" onclick="cancel_booking('1641967','5E2NFPBJ57');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641967" id="hotel_name_1641967" type="text" value="Hotel Cornice" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641967" id="location_1641967" type="text" value="Adelaide" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641967" id="rooms_1641967" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641967" id="first_name_1641967" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641967" id="last_name_1641967" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641967" id="arr_date_1641967" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641967" id="dep_date_1641967" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641967" id="no_days_1641967" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641967" id="room_type_1641967" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641967" id="price_night_1641967" type="text" value="AUD $ 100" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641967" id="total_price_1641967" type="text" value="AUD $ 121" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Cornice
+Location: Adelaide
+--------------------------------
+Order Field ID: order_id_1641968
+Order ID Value: 2V3D0Y3978
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641968"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641968" id="order_id_1641968" type="text" value="2V3D0Y3978" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641968" id="btn_id_1641968" type="button" style="width:150px;" value="Cancel 2V3D0Y3978" onclick="cancel_booking('1641968','2V3D0Y3978');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641968" id="hotel_name_1641968" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641968" id="location_1641968" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641968" id="rooms_1641968" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641968" id="first_name_1641968" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641968" id="last_name_1641968" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641968" id="arr_date_1641968" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641968" id="dep_date_1641968" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641968" id="no_days_1641968" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641968" id="room_type_1641968" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641968" id="price_night_1641968" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641968" id="total_price_1641968" type="text" value="AUD $ 149" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641969
+Order ID Value: O502H3L72B
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641969"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641969" id="order_id_1641969" type="text" value="O502H3L72B" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641969" id="btn_id_1641969" type="button" style="width:150px;" value="Cancel O502H3L72B" onclick="cancel_booking('1641969','O502H3L72B');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641969" id="hotel_name_1641969" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641969" id="location_1641969" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641969" id="rooms_1641969" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641969" id="first_name_1641969" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641969" id="last_name_1641969" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641969" id="arr_date_1641969" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641969" id="dep_date_1641969" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641969" id="no_days_1641969" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641969" id="room_type_1641969" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641969" id="price_night_1641969" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641969" id="total_price_1641969" type="text" value="AUD $ 149" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641970
+Order ID Value: 7FYA059882
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641970"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641970" id="order_id_1641970" type="text" value="7FYA059882" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641970" id="btn_id_1641970" type="button" style="width:150px;" value="Cancel 7FYA059882" onclick="cancel_booking('1641970','7FYA059882');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641970" id="hotel_name_1641970" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641970" id="location_1641970" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641970" id="rooms_1641970" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641970" id="first_name_1641970" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641970" id="last_name_1641970" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641970" id="arr_date_1641970" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641970" id="dep_date_1641970" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641970" id="no_days_1641970" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641970" id="room_type_1641970" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641970" id="price_night_1641970" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641970" id="total_price_1641970" type="text" value="AUD $ 149" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641971
+Order ID Value: 0MOH514L89
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641971"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641971" id="order_id_1641971" type="text" value="0MOH514L89" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641971" id="btn_id_1641971" type="button" style="width:150px;" value="Cancel 0MOH514L89" onclick="cancel_booking('1641971','0MOH514L89');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641971" id="hotel_name_1641971" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641971" id="location_1641971" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641971" id="rooms_1641971" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641971" id="first_name_1641971" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641971" id="last_name_1641971" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641971" id="arr_date_1641971" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641971" id="dep_date_1641971" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641971" id="no_days_1641971" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641971" id="room_type_1641971" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641971" id="price_night_1641971" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641971" id="total_price_1641971" type="text" value="AUD $ 149" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641973
+Order ID Value: C8E4QV44D2
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641973"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641973" id="order_id_1641973" type="text" value="C8E4QV44D2" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641973" id="btn_id_1641973" type="button" style="width:150px;" value="Cancel C8E4QV44D2" onclick="cancel_booking('1641973','C8E4QV44D2');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641973" id="hotel_name_1641973" type="text" value="Hotel Cornice" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641973" id="location_1641973" type="text" value="Adelaide" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641973" id="rooms_1641973" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641973" id="first_name_1641973" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641973" id="last_name_1641973" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641973" id="arr_date_1641973" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641973" id="dep_date_1641973" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641973" id="no_days_1641973" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641973" id="room_type_1641973" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641973" id="price_night_1641973" type="text" value="AUD $ 100" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641973" id="total_price_1641973" type="text" value="AUD $ 121" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Cornice
+Location: Adelaide
+--------------------------------
+Order Field ID: order_id_1641974
+Order ID Value: ZJ7W59N47L
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641974"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641974" id="order_id_1641974" type="text" value="ZJ7W59N47L" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641974" id="btn_id_1641974" type="button" style="width:150px;" value="Cancel ZJ7W59N47L" onclick="cancel_booking('1641974','ZJ7W59N47L');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641974" id="hotel_name_1641974" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641974" id="location_1641974" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641974" id="rooms_1641974" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641974" id="first_name_1641974" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641974" id="last_name_1641974" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641974" id="arr_date_1641974" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641974" id="dep_date_1641974" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641974" id="no_days_1641974" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641974" id="room_type_1641974" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641974" id="price_night_1641974" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641974" id="total_price_1641974" type="text" value="AUD $ 149" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641975
+Order ID Value: ZT8N223AC8
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641975"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641975" id="order_id_1641975" type="text" value="ZT8N223AC8" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641975" id="btn_id_1641975" type="button" style="width:150px;" value="Cancel ZT8N223AC8" onclick="cancel_booking('1641975','ZT8N223AC8');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641975" id="hotel_name_1641975" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641975" id="location_1641975" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641975" id="rooms_1641975" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641975" id="first_name_1641975" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641975" id="last_name_1641975" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641975" id="arr_date_1641975" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641975" id="dep_date_1641975" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641975" id="no_days_1641975" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641975" id="room_type_1641975" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641975" id="price_night_1641975" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641975" id="total_price_1641975" type="text" value="AUD $ 149" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641976
+Order ID Value: 5GTQF51GI5
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641976"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641976" id="order_id_1641976" type="text" value="5GTQF51GI5" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641976" id="btn_id_1641976" type="button" style="width:150px;" value="Cancel 5GTQF51GI5" onclick="cancel_booking('1641976','5GTQF51GI5');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641976" id="hotel_name_1641976" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641976" id="location_1641976" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641976" id="rooms_1641976" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641976" id="first_name_1641976" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641976" id="last_name_1641976" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641976" id="arr_date_1641976" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641976" id="dep_date_1641976" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641976" id="no_days_1641976" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641976" id="room_type_1641976" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641976" id="price_night_1641976" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641976" id="total_price_1641976" type="text" value="AUD $ 149" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641977
+Order ID Value: 0T1W71PEJ7
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641977"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641977" id="order_id_1641977" type="text" value="0T1W71PEJ7" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641977" id="btn_id_1641977" type="button" style="width:150px;" value="Cancel 0T1W71PEJ7" onclick="cancel_booking('1641977','0T1W71PEJ7');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641977" id="hotel_name_1641977" type="text" value="Hotel Creek" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641977" id="location_1641977" type="text" value="Sydney" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641977" id="rooms_1641977" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641977" id="first_name_1641977" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641977" id="last_name_1641977" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641977" id="arr_date_1641977" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641977" id="dep_date_1641977" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641977" id="no_days_1641977" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641977" id="room_type_1641977" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641977" id="price_night_1641977" type="text" value="AUD $ 125" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641977" id="total_price_1641977" type="text" value="AUD $ 149" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Creek
+Location: Sydney
+--------------------------------
+Order Field ID: order_id_1641981
+Order ID Value: 56GAB178ME
+Row HTML:
+<tr>
+			<td bgcolor="#FFFFFF"><input name="ids[]" type="checkbox" value="1641981"></td>
+              <td bgcolor="#FFFFFF"><input name="order_id_1641981" id="order_id_1641981" type="text" value="56GAB178ME" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="btn_id_1641981" id="btn_id_1641981" type="button" style="width:150px;" value="Cancel 56GAB178ME" onclick="cancel_booking('1641981','56GAB178ME');"></td>
+              <td bgcolor="#FFFFFF"><input name="hotel_name_1641981" id="hotel_name_1641981" type="text" value="Hotel Cornice" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="location_1641981" id="location_1641981" type="text" value="Adelaide" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="rooms_1641981" id="rooms_1641981" type="text" value="2 Rooms" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="first_name_1641981" id="first_name_1641981" type="text" value="Jahangir" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+			  <td bgcolor="#FFFFFF"><input name="last_name_1641981" id="last_name_1641981" type="text" value="Ahmed" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="arr_date_1641981" id="arr_date_1641981" type="text" value="01/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="dep_date_1641981" id="dep_date_1641981" type="text" value="02/11/2026" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="no_days_1641981" id="no_days_1641981" type="text" value="1 Days" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="room_type_1641981" id="room_type_1641981" type="text" value="Standard" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="price_night_1641981" id="price_night_1641981" type="text" value="AUD $ 100" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+              <td bgcolor="#FFFFFF"><input name="total_price_1641981" id="total_price_1641981" type="text" value="AUD $ 121" class="select_text" onfocus="disable_ctrlV()" onkeypress="return Nothingonly(event)"></td>
+            </tr>
+Hotel: Hotel Cornice
+Location: Adelaide
+Test Completed
+Browser kept open for debugging.

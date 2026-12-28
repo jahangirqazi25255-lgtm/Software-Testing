@@ -1,0 +1,45 @@
+Test Started
+Chrome Opened
+Website Opened
+Login Process Started
+Entering Username...
+Username Entered Successfully!
+Entering Password...
+Password Entered Successfully!
+Checking Login Button...
+Login Button Found!
+Login Button Clicked Successfully!
+Login Process Completed
+TC-103: Login Completed!
+TC-103: Search Hotel Page Opened!
+TC-103 Check-in: 27/10/2026
+TC-103 Check-out: 29/10/2026
+Location Selected: Sydney
+Hotel Selected: Hotel Creek
+Room Type Selected: Standard
+Rooms Selected: 1 - One
+Check In Date: 27/10/2026
+Check Out Date: 29/10/2026
+Adults Selected: 2 - Two
+Children Selected: 0 - None
+Search Button Clicked!
+Hotel Search Completed!
+TC-103: Search Button Clicked!
+TC-103 Page Response:
+Welcome to Adactin Group of Hotels Hello Username! Search Hotel | Booked Itinerary | Change Password | Logout
+Adactin Hotel Mobile App
+DOWNLOAD the Hotel Mobile App and extend your experience. Click to know more about how to get the app on Android or IOS.
+HotelApp Web Services
+Access Hotel App SOAP and Rest Services to learn web services testing. Click to know more.
+Sample TestCases
+DOWNLOAD a complete set of readymade sample TEST CASES for this application. Enjoy automation!
+Known Defects
+DOWNLOAD list of known defects for this application.
+Book on Automation
+About Adactin
+Get solutions for all your testing needs. Visit www.adactin.com today!
+Select Hotel
+Select Hotel Name Location Rooms Arrival Date Departure Date No. of Days Rooms Type Price per Night Total Price (excl. GST)
+  © 2026 - Adactin.com. All Rights Reserved. Adactin Group Pty. Ltd.
+Test Completed
+Browser kept open for debugging.

@@ -1,0 +1,45 @@
+Test Started
+Chrome Opened
+Website Opened
+Login Process Started
+Entering Username...
+Username Entered Successfully!
+Entering Password...
+Password Entered Successfully!
+Checking Login Button...
+Login Button Found!
+Login Button Clicked Successfully!
+Login Process Completed
+Location Selected: Sydney
+Hotel Selected: Hotel Creek
+Room Type Selected: Standard
+Rooms Selected: 2 - Two
+Check In Date: 01/11/2026
+Check Out Date: 02/11/2026
+Adults Selected: 1 - One
+Children Selected: 0 - None
+Search Button Clicked!
+Hotel Search Completed!
+Selecting Hotel...
+Hotel Selected Successfully!
+Clicking Continue Button...
+Continue Button Clicked!
+Booking form fields filled.
+Book Now button clicked.
+Booking confirmation page opened.
+TC-118: Booking Created Successfully!
+TC-118 Order ID: Q0Y38N6ML8
+My Itinerary Button Clicked!
+Order ID Search Submitted!
+TC-118: Searched Booking Details
+--------------------------------
+Order ID: Q0Y38N6ML8
+Hotel: Hotel Creek
+Location: Sydney
+Room Type: Standard
+Rooms: 2 Rooms
+Check-in: 01/11/2026
+Check-out: 02/11/2026
+TC-118: All Searched Booking Details Match!
+Test Completed
+Browser kept open for debugging.

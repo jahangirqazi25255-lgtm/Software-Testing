@@ -1,0 +1,16 @@
+Test Started
+Chrome Opened
+Website Opened
+Login Test Started
+Entering Username...
+Username Entered Successfully!
+Entering Password...
+Password Entered Successfully!
+Username and Password Entered
+Checking Login Button...
+Login Button Found!
+Login Button Clicked Successfully!
+Login Successful!
+Current URL: https://adactinhotelapp.com/SearchHotel.php
+Test Completed
+Browser kept open for debugging.

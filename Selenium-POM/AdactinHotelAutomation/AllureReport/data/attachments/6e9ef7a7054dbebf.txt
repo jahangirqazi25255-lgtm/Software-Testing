@@ -1,0 +1,36 @@
+Test Started
+Chrome Opened
+Website Opened
+Login Process Started
+Entering Username...
+Username Entered Successfully!
+Entering Password...
+Password Entered Successfully!
+Checking Login Button...
+Login Button Found!
+Login Button Clicked Successfully!
+Login Process Completed
+Location Selected: Sydney
+Hotel Selected: Hotel Creek
+Room Type Selected: Standard
+Rooms Selected: 2 - Two
+Check In Date: 01/11/2026
+Check Out Date: 02/11/2026
+Adults Selected: 1 - One
+Children Selected: 0 - None
+Search Button Clicked!
+Hotel Search Completed!
+Selecting Hotel...
+Hotel Selected Successfully!
+Clicking Continue Button...
+Continue Button Clicked!
+TC-112: Final Billed Price Verification
+---------------------------------------
+Actual Total Price: AUD 135
+Expected GST (10%): AUD 13.50
+Actual GST: AUD 13.5
+Calculated Final Price: AUD 148.50
+Actual Final Billed Price: AUD 148.5
+Instructor Expected Final Price: AUD 137.5
+Test Completed
+Browser kept open for debugging.

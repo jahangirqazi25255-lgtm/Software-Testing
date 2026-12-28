@@ -1,0 +1,22 @@
+Test Started
+Chrome Opened
+Website Opened
+TC-120: Login Page Title: Adactin.com - Hotel Reservation System
+Login Process Started
+Entering Username...
+Username Entered Successfully!
+Entering Password...
+Password Entered Successfully!
+Checking Login Button...
+Login Button Found!
+Login Button Clicked Successfully!
+Login Process Completed
+TC-120: Search Hotel Page Title: Adactin.com - Search Hotel
+TC-120: Search Hotel Navigation Verified!
+--------------------------------
+TC-120: Booked Itinerary Diagnostics
+Current URL: https://adactinhotelapp.com/BookedItinerary.php
+Current Page Title: Adactin.com - Select Hotel
+Booked Itinerary Heading Displayed: True
+Test Completed
+Browser kept open for debugging.
